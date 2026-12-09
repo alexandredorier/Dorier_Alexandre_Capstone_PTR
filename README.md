@@ -44,6 +44,7 @@ Seven CSV files are required. Retain the original filenames and formats. The not
 - DAX indices: https://www.capitaliq.spglobal.com/ — export monthly historical closing levels for both indices, including December 2006 through December 2025. The CSV parser expects Date and Close columns, dates formatted MM.YYYY and European-formatted closing values.
 
 The original Capital IQ datasets are not included because redistribution permissions have not been confirmed. Authorized users should obtain the datasets through their institutional subscription. All data remain subject to their respective licensing conditions.
+Due to potential licensing restrictions, the individual values and descriptive statistics of the dividend yield proxy derived from the S&P Capital IQ datasets are not displayed in the notebook's data inspection tables. However, the dividend yield proxy remains fully included in the feature engineering, model estimation and empirical analysis. This precaution only affects the display of the data and does not alter the methodology or the empirical results reported in the accompanying manuscript. All seven original datasets are required to reproduce the complete analysis.
 
 ## How to Run the Notebook
 
