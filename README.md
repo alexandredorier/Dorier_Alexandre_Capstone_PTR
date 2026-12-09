@@ -40,7 +40,7 @@ Seven CSV files are required. Retain the original filenames and formats. The not
 - Housing data: https://sites.google.com/view/ahlfeldt/toolkits-and-webtools/property-price-indices — select the 2026 county-level residential purchase and rental datasets covering 2007–2025.
 - CPI: https://genesis.destatis.de/datenbank/online/statistic/61111/details — Table 61111-0001, annual German CPI, base 2020 = 100.
 - Real wages: https://genesis.destatis.de/datenbank/online/statistic/62361/details — Table 62361-0020, annual real wage index, base 2025 = 100.
-- Interest rates: https://fred.stlouisfed.org/series/IR3TIB01DEM156N — monthly observations, subject to applicable usage terms.
+- Interest rates: https://data-explorer.oecd.org/ — Key short-term economic indicators, Germany, short-term interest rates (IR3TIB), monthly, percent per annum, January 2006–December 2025. The original OECD export was reformatted for compatibility with the notebook.
 - DAX indices: https://www.capitaliq.spglobal.com/ — export monthly historical closing levels for both indices, including December 2006 through December 2025. The CSV parser expects Date and Close columns, dates formatted MM.YYYY and European-formatted closing values.
 
 The original Capital IQ datasets are not included because redistribution permissions have not been confirmed. Authorized users should obtain the datasets through their institutional subscription. All data remain subject to their respective licensing conditions.
