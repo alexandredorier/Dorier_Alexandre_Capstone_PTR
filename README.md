@@ -63,6 +63,7 @@ The notebook automatically identifies the datasets and generates the empirical r
 - **Full mode (`FULL_SEARCH = True`):** Repeats hyperparameter optimization and nested cross-validation. This mode is more computationally demanding.
 
 A fixed random seed of 42 is used for reproducibility. Exact numerical reproduction requires the original data versions and compatible software dependencies.
+Both quick mode and full-search mode have been successfully executed and reproduce the empirical results reported in the accompanying manuscript at the reported numerical precision.
 
 ## Main Results
 
